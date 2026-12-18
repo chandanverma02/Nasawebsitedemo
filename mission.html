@@ -1,76 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NASA | Jobs & Careers</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASA | Missions</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0b0e14;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      background-color: #05070a;
+      border-bottom: 1px solid #222;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .logo span {
+      background-color: #0b3d91;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-right: 8px;
+    }
+
+    nav a {
+      color: #a8b3cf;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover, nav a.active {
+      color: #fc3d21;
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(11,14,20,1)),
+                  url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #cfd8ea;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* Missions Container */
+    .container {
+      max-width: 1150px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 30px;
+      border-left: 5px solid #fc3d21;
+      padding-left: 15px;
+    }
+
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 25px;
+    }
+
+    /* Card Design */
+    .card {
+      background-color: #131823;
+      border: 1px solid #232c3d;
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: #fc3d21;
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .status {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .active-status {
+      background-color: rgba(16, 185, 129, 0.2);
+      color: #10b981;
+      border: 1px solid #10b981;
+    }
+
+    .upcoming-status {
+      background-color: rgba(252, 61, 33, 0.2);
+      color: #fc3d21;
+      border: 1px solid #fc3d21;
+    }
+
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #a8b3cf;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .details {
+      font-size: 13px;
+      color: #7c8aa6;
+      border-top: 1px solid #232c3d;
+      padding-top: 12px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #05070a;
+      border-top: 1px solid #222;
+      color: #7c8aa6;
+      margin-top: 60px;
+      font-size: 14px;
+    }
+  </style>
 </head>
 <body>
 
-    <header>
-        <a href="index.html" class="logo">NA<span>SA</span></a>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="missions.html">Missions</a></li>
-                <li><a href="news.html">News & Events</a></li>
-                <li><a href="jobs.html" class="active">Jobs</a></li>
-                <li><a href="login.html">Login / Signup</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- Header -->
+  <header>
+    <a href="#" class="logo"><span>NASA</span>MISSIONS</a>
+    <nav>
+      <a href="index.html">News &amp; Events</a>
+      <a href="Mission.html" class="active">Missions</a>
+    </nav>
+  </header>
 
-    <div class="container">
-        <h1 class="page-title">Careers at NASA</h1>
-        <p class="page-subtitle">Help us push the boundaries of human exploration and technology.</p>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Exploring the Unknown</h1>
+    <p>Discover NASA's past, present, and future missions across the Moon, Mars, and deep space.</p>
+  </section>
 
-        <div class="grid">
-            <div class="card">
-                <div class="card-body">
-                    <span class="badge">Engineering</span>
-                    <h3>Aerospace Engineer</h3>
-                    <p><strong>Location:</strong> Houston, Texas (Johnson Space Center)</p>
-                    <p>Design, test, and oversee the manufacturing of spacecraft propulsion and navigation systems.</p>
-                    <a href="login.html" class="btn">Apply Now</a>
-                </div>
-            </div>
+  <!-- Missions Section -->
+  <div class="container">
+    <h2 class="section-title">Featured Space Missions</h2>
 
-            <div class="card">
-                <div class="card-body">
-                    <span class="badge">Software & IT</span>
-                    <h3>Flight Software Developer</h3>
-                    <p><strong>Location:</strong> Pasadena, California (JPL)</p>
-                    <p>Develop reliable embedded C/C++ and Python software for autonomous Mars rovers and satellites.</p>
-                    <a href="login.html" class="btn">Apply Now</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-body">
-                    <span class="badge">Science</span>
-                    <h3>Astrophysicist</h3>
-                    <p><strong>Location:</strong> Greenbelt, Maryland (Goddard Center)</p>
-                    <p>Analyze deep-space telescope data to study exoplanets, black holes, and cosmic radiation.</p>
-                    <a href="login.html" class="btn">Apply Now</a>
-                </div>
-            </div>
-
-            <div class="card">
-                <div class="card-body">
-                    <span class="badge">Internship</span>
-                    <h3>Student Web Developer Intern</h3>
-                    <p><strong>Location:</strong> Remote / Hybrid</p>
-                    <p>Assist the public communications team in building interactive educational web portals.</p>
-                    <a href="login.html" class="btn">Apply Now</a>
-                </div>
-            </div>
+    <div class="mission-grid">
+      <!-- Mission 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=80" alt="Artemis Program">
+        <div class="card-content">
+          <span class="status upcoming-status">Upcoming</span>
+          <h3>Artemis II</h3>
+          <p>First crewed mission of the Artemis program, sending four astronauts on a lunar flyby to test deep-space systems.</p>
+          <div class="details">
+            <span>Target: Moon</span>
+            <span>Launch: 2026</span>
+          </div>
         </div>
-    </div>
+      </div>
 
-    <footer>
-        <p>&copy; 2026 NASA College Mini Project | Designed for Educational Purpose</p>
-    </footer>
+      <!-- Mission 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=800&q=80" alt="Mars Rover">
+        <div class="card-content">
+          <span class="status active-status">Active</span>
+          <h3>Perseverance Rover</h3>
+          <p>Exploring Jezero Crater on Mars to search for signs of ancient microbial life and collect rock samples.</p>
+          <div class="details">
+            <span>Target: Mars</span>
+            <span>Launched: 2020</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" alt="James Webb Telescope">
+        <div class="card-content">
+          <span class="status active-status">Active</span>
+          <h3>James Webb Telescope</h3>
+          <p>The premier space science observatory peering back in time to capture the earliest galaxies in infrared.</p>
+          <div class="details">
+            <span>Target: Deep Space</span>
+            <span>Launched: 2021</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 NASA Mini Project &mdash; Missions Portal</p>
+  </footer>
 
 </body>
 </html>
